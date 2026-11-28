@@ -19,7 +19,7 @@ python3 scripts/preflight_site.py .
 ## Contact paths
 
 - Phone: +1 346-645-6597
-- Online appointment: https://cal.com/sumitdatta/auto-detail-service
+- Online appointment: https://houstoncardetailingexotic.shop/scheduling
 
 ## Truth constraints
 

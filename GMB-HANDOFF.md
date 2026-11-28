@@ -12,7 +12,7 @@ Build and launch a polished mobile auto detailing website and Google Business Pr
 - Primary market: Houston, Texas
 - Street address: 3418 Georgetown St, Houston, TX 77005
 - Phone: +1 346-645-6597
-- Booking link: https://cal.com/sumitdatta/auto-detail-service
+- Booking link: https://houstoncardetailingexotic.shop/scheduling
 - Domain: `houstoncardetailingexotic.shop`
 - Domain status: registered successfully on 2026-07-16; expires 2027-07-16
 - Registration settings: one year, high privacy with consent, `autoRenew: false`

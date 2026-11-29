@@ -1,4 +1,4 @@
-# Houston Car Detailing Exotic
+# Houston Mobile Car Detailing Exotic
 
 > Appointment-based mobile car detailing in Houston, Texas.
 
@@ -8,7 +8,7 @@
 - [Local service information](https://houstoncardetailingexotic.shop/#local-detailing): How mobile detailing works in Houston.
 
 ## Verified business facts
-- Business name: Houston Car Detailing Exotic
+- Business name: Houston Mobile Car Detailing Exotic
 - Primary service area: Houston, Texas
 - Telephone: +1 346-645-6597
 - Service: Appointment-based mobile car detailing

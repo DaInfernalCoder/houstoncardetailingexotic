@@ -395,7 +395,7 @@ h2 em {
   position: absolute;
   z-index: 2;
   inset: 0;
-  background: url("/assets/hero-reflection.jpg") 48% 50% / cover no-repeat;
+  background: url("/assets/hero-reflection.webp") 48% 50% / cover no-repeat;
   content: "";
   pointer-events: none;
 }

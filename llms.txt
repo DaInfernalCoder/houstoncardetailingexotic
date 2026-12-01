@@ -1,27 +1,47 @@
 # Houston Mobile Car Detailing Exotic
 
-> Appointment-based mobile car detailing in Houston, Texas.
+> Appointment-based mobile car detailing for garage-kept, high-value and specialty vehicles in West University Place, Southampton and the Museum District of Houston, Texas.
 
-## Primary pages
-- [Homepage](https://houstoncardetailingexotic.shop/): Business, service, pricing, process, and contact information.
-- [Services](https://houstoncardetailingexotic.shop/#services): Interior, exterior, and complete vehicle detailing options.
-- [Local service information](https://houstoncardetailingexotic.shop/#local-detailing): How mobile detailing works in Houston.
-
-## Verified business facts
-- Business name: Houston Mobile Car Detailing Exotic
-- Primary service area: Houston, Texas
-- Telephone: +1 346-645-6597
-- Service: Appointment-based mobile car detailing
+## Key facts
+- Business: Houston Mobile Car Detailing Exotic
+- Address: 3418 Georgetown St, Houston, TX 77005
+- Phone: +1 346-645-6597
 - Booking: https://houstoncardetailingexotic.shop/scheduling
-- Google review profile: https://g.page/r/CbbDbgMq5E5MEBM/review
+- Services: interior car detailing, exterior car detailing, mobile car wash, headlight restoration
+- Neighborhoods: West University Place, Southampton, Museum District
+- Pricing on the home page: Basic Detail $200, Premium Detail $250, Exterior Wash add-on $50
 
-<!-- SEO-NEXT:START -->
-## Expanded pages
-- [Services](https://houstoncardetailingexotic.shop/services/)
-- [Interior Car Detailing](https://houstoncardetailingexotic.shop/services/interior-car-detailing/)
-- [Exterior Car Detailing](https://houstoncardetailingexotic.shop/services/exterior-car-detailing/)
-- [Mobile Car Wash](https://houstoncardetailingexotic.shop/services/mobile-car-wash/)
-- [Headlight Restoration & Polishing](https://houstoncardetailingexotic.shop/services/headlight-restoration/)
-- [About](https://houstoncardetailingexotic.shop/about/)
-- [Contact](https://houstoncardetailingexotic.shop/contact/)
-<!-- SEO-NEXT:END -->
+## Core pages
+- [Home](https://houstoncardetailingexotic.shop/)
+- [Interior Car Detailing in Houston, TX](https://houstoncardetailingexotic.shop/services/interior-car-detailing/)
+- [Exterior Car Detailing in Houston, TX](https://houstoncardetailingexotic.shop/services/exterior-car-detailing/)
+- [Mobile Car Wash in Houston, TX](https://houstoncardetailingexotic.shop/services/mobile-car-wash/)
+- [Headlight Polishing in Houston, TX](https://houstoncardetailingexotic.shop/services/headlight-restoration/)
+- [Mobile Detailing Services in Houston, TX](https://houstoncardetailingexotic.shop/services/)
+- [Mobile Car Detailing in West U, Houston TX](https://houstoncardetailingexotic.shop/locations/west-university-place-houston-tx/)
+- [Mobile Car Detailing in Southampton, Houston TX](https://houstoncardetailingexotic.shop/locations/southampton-houston-tx/)
+- [Mobile Car Detailing in the Museum District, Houston TX](https://houstoncardetailingexotic.shop/locations/museum-district-houston-tx/)
+- [Houston Detailing Locations](https://houstoncardetailingexotic.shop/locations/)
+- [Garage-Kept Car Detailing: What Actually Needs Doing](https://houstoncardetailingexotic.shop/blog/garage-kept-car-detailing-what-actually-needs-doing/)
+- [Matte, Satin and Wrapped Finishes: Care Between Washes](https://houstoncardetailingexotic.shop/blog/matte-satin-and-wrapped-finishes-between-washes/)
+- [How to Prepare a High-Value Car for a Mobile Detail](https://houstoncardetailingexotic.shop/blog/preparing-a-high-value-car-for-a-mobile-detail/)
+- [Car Care Blog for Houston Owners](https://houstoncardetailingexotic.shop/blog/)
+- [About Houston Mobile Car Detailing Exotic](https://houstoncardetailingexotic.shop/about/)
+- [Contact Houston Mobile Car Detailing Exotic](https://houstoncardetailingexotic.shop/contact/)
+- [Customer Reviews](https://houstoncardetailingexotic.shop/reviews/)
+- [Photo Gallery](https://houstoncardetailingexotic.shop/gallery/)
+- [FAQ](https://houstoncardetailingexotic.shop/faq/)
+
+## Service pages in each neighborhood
+- [Interior Detailing in West University Place, Houston](https://houstoncardetailingexotic.shop/locations/west-university-place-houston-tx/interior-car-detailing-west-u/)
+- [Exterior Detailing in West University Place, Houston](https://houstoncardetailingexotic.shop/locations/west-university-place-houston-tx/exterior-car-detailing-west-u/)
+- [Mobile Car Wash in West University Place, TX](https://houstoncardetailingexotic.shop/locations/west-university-place-houston-tx/mobile-car-wash-west-u/)
+- [Headlight Polishing in West University Place, Houston](https://houstoncardetailingexotic.shop/locations/west-university-place-houston-tx/headlight-restoration-west-u/)
+- [Interior Detailing in Southampton, TX](https://houstoncardetailingexotic.shop/locations/southampton-houston-tx/interior-car-detailing-southampton/)
+- [Exterior Detailing in Southampton, TX](https://houstoncardetailingexotic.shop/locations/southampton-houston-tx/exterior-car-detailing-southampton/)
+- [Mobile Car Wash in Southampton, TX](https://houstoncardetailingexotic.shop/locations/southampton-houston-tx/mobile-car-wash-southampton/)
+- [Headlight Polishing in Southampton, TX](https://houstoncardetailingexotic.shop/locations/southampton-houston-tx/headlight-restoration-southampton/)
+- [Interior Detailing in Museum District, TX](https://houstoncardetailingexotic.shop/locations/museum-district-houston-tx/interior-car-detailing-museum-district/)
+- [Exterior Detailing in Museum District, TX](https://houstoncardetailingexotic.shop/locations/museum-district-houston-tx/exterior-car-detailing-museum-district/)
+- [Mobile Car Wash in Museum District, TX](https://houstoncardetailingexotic.shop/locations/museum-district-houston-tx/mobile-car-wash-museum-district/)
+- [Headlight Polishing in Museum District, TX](https://houstoncardetailingexotic.shop/locations/museum-district-houston-tx/headlight-restoration-museum-district/)

@@ -1,7 +1,38 @@
 {
   "config": {
     "cleanUrls": true,
-    "trailingSlash": false
+    "trailingSlash": true,
+    "headers": [
+      {
+        "source": "/(.*)",
+        "headers": [
+          {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+          }
+        ]
+      }
+    ]
   },
   "domains": [
     {
@@ -34,28 +65,64 @@
     }
   ],
   "files": [
+    "/3e1a9c7f5b2d4086a1c4e9f07d52b8a6.txt",
     "/about/index.html",
     "/assets/detail-chrome.jpg",
+    "/assets/detail-chrome.webp",
     "/assets/favicon.svg",
     "/assets/hero-reflection.jpg",
+    "/assets/hero-reflection.webp",
     "/assets/logo.svg",
+    "/assets/photos/exotic-bentley-bay.webp",
+    "/assets/photos/exotic-coupe.webp",
+    "/assets/photos/exotic-foam-wash.webp",
+    "/assets/photos/exotic-hood-polish.webp",
+    "/assets/photos/exotic-mirror-wash.webp",
+    "/assets/photos/exotic-seat-wipe.webp",
     "/assets/service-foam.jpg",
+    "/assets/service-foam.webp",
     "/assets/service-interior.jpg",
+    "/assets/service-interior.webp",
     "/assets/service-polish.jpg",
+    "/assets/service-polish.webp",
     "/assets/service-wheel.jpg",
+    "/assets/service-wheel.webp",
+    "/blog/garage-kept-car-detailing-what-actually-needs-doing/index.html",
+    "/blog/index.html",
+    "/blog/matte-satin-and-wrapped-finishes-between-washes/index.html",
+    "/blog/preparing-a-high-value-car-for-a-mobile-detail/index.html",
     "/contact/index.html",
+    "/faq/index.html",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
+    "/locations/index.html",
+    "/locations/museum-district-houston-tx/exterior-car-detailing-museum-district/index.html",
+    "/locations/museum-district-houston-tx/headlight-restoration-museum-district/index.html",
+    "/locations/museum-district-houston-tx/index.html",
+    "/locations/museum-district-houston-tx/interior-car-detailing-museum-district/index.html",
+    "/locations/museum-district-houston-tx/mobile-car-wash-museum-district/index.html",
+    "/locations/southampton-houston-tx/exterior-car-detailing-southampton/index.html",
+    "/locations/southampton-houston-tx/headlight-restoration-southampton/index.html",
+    "/locations/southampton-houston-tx/index.html",
+    "/locations/southampton-houston-tx/interior-car-detailing-southampton/index.html",
+    "/locations/southampton-houston-tx/mobile-car-wash-southampton/index.html",
+    "/locations/west-university-place-houston-tx/exterior-car-detailing-west-u/index.html",
+    "/locations/west-university-place-houston-tx/headlight-restoration-west-u/index.html",
+    "/locations/west-university-place-houston-tx/index.html",
+    "/locations/west-university-place-houston-tx/interior-car-detailing-west-u/index.html",
+    "/locations/west-university-place-houston-tx/mobile-car-wash-west-u/index.html",
     "/portfolio-components.css",
     "/portfolio-components.js",
+    "/reviews/index.html",
     "/robots.txt",
     "/script.js",
-    "/seo-pages.css",
     "/services/exterior-car-detailing/index.html",
     "/services/headlight-restoration/index.html",
     "/services/index.html",
     "/services/interior-car-detailing/index.html",
     "/services/mobile-car-wash/index.html",
+    "/site-theme.css",
     "/sitemap.xml",
     "/styles.css"
   ]
